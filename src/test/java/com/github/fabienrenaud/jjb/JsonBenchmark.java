@@ -287,6 +287,13 @@ public abstract class JsonBenchmark<T> {
     }
 
     @Test
+    public void helidon() throws Exception {
+        for (int i = 0; i < ITERATIONS; i++) {
+            test(Library.HELIDON, BENCH.helidon());
+        }
+    }
+
+    @Test
     public void sjf4j_simple() throws Exception {
         for (int i = 0; i < ITERATIONS; i++) {
             test(Library.SJF4J, BENCH.sjf4j_simple());

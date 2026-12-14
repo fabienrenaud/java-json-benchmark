@@ -153,6 +153,10 @@ public abstract class JsonBench {
         return null;
     }
 
+    public Object helidon() throws Exception {
+        return null;
+    }
+
     public Object sjf4j_simple() throws Exception {
         return null;
     }
